@@ -1,5 +1,13 @@
 # Welcome to the VR_Robot wiki!
 
+## How-To Guides (TODO fill these in and link to them)
+
+* How to add a robot via URDF
+* How to input necessary components into a new AR or VR project
+* How to connect to ROS on both sides
+
+## Existing Scripts
+
 The following links go to pages with descriptions of each of the Unity scripts available for use. Please keep this up to date.
 
 * [Point Cloud Publisher](https://github.com/parasollab/VR_Robot/wiki/Point-Cloud-Publisher): Sends information about the geometry of the environment to ROS.
