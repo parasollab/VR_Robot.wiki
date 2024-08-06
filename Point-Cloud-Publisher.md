@@ -10,3 +10,5 @@ The script takes several parameters:
 * The tags to include (typically `obstacle`, but add as many as needed).
 
 Currently, this assumes a static environment and will cache the point cloud after it is initially computed.
+
+This script should be added as a component to an empty game object in the scene.
