@@ -5,6 +5,7 @@
 * How to add a robot via URDF
 * How to input necessary components into a new AR or VR project
 * How to connect to ROS on both sides
+* How to import custom message types
 
 ## Existing Scripts
 
