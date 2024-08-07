@@ -5,7 +5,7 @@
 * How to add a robot via URDF
 * How to input necessary components into a new AR or VR project
 * How to connect to ROS on both sides
-* How to import custom message types
+* [How to import custom ROS message types](https://github.com/parasollab/VR_Robot/wiki/Importing-Custom-ROS-Message-Types)
 
 ## Existing Scripts
 
