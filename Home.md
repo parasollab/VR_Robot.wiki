@@ -1,5 +1,7 @@
 # Welcome to the VR_Robot wiki!
 
+The companion repository to this project is [hri_ws](https://github.com/parasollab/hri_ws), which contains all of the ROS nodes necessary.
+
 ## How-To Guides (TODO fill these in and link to them)
 
 * How to add a robot via URDF
