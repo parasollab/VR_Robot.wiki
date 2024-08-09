@@ -6,7 +6,7 @@ The companion repository to this project is [hri_ws](https://github.com/parasoll
 
 * How to add a robot via URDF
 * How to input necessary components into a new AR or VR project
-* How to connect to ROS on both sides
+* [How to setup the ROS connection](https://github.com/parasollab/VR_Robot/wiki/ROS-Connection-Setup)
 * [How to import custom ROS message types](https://github.com/parasollab/VR_Robot/wiki/Importing-Custom-ROS-Message-Types)
 
 ## Existing Scripts
