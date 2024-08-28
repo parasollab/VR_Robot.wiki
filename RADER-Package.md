@@ -8,6 +8,7 @@ If you change files in this project outside of the RADER package, you can commit
 
 ```bash
 cd Packages/RADER
+git add .
 git commit -m "example message"
 git push
 ```
