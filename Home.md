@@ -4,7 +4,7 @@ The companion repository to this project is [hri_ws](https://github.com/parasoll
 
 IMPORTANT: The Unity package storing generic components for the XR interface live in the [RADER repo](https://github.com/parasollab/RADER) (more info [here](https://github.com/parasollab/VR_Robot/wiki/RADER-Package)).
 
-## How-To Guides (TODO fill these in and link to them)
+## How-To Guides
 
 * [How to add and set up a robot via URDF](https://github.com/parasollab/VR_Robot/wiki/Robot-URDF-Setup)
 * [How to setup the ROS connection](https://github.com/parasollab/VR_Robot/wiki/ROS-Connection-Setup)
