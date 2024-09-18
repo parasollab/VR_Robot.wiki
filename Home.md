@@ -6,7 +6,7 @@ IMPORTANT: The Unity package storing generic components for the XR interface liv
 
 ## How-To Guides (TODO fill these in and link to them)
 
-* How to add a robot via URDF
+* [How to add and set up a robot via URDF](https://github.com/parasollab/VR_Robot/wiki/Robot-URDF-Setup)
 * How to input necessary components into a new AR or VR project
 * [How to setup the ROS connection](https://github.com/parasollab/VR_Robot/wiki/ROS-Connection-Setup)
 * [How to import custom ROS message types](https://github.com/parasollab/VR_Robot/wiki/Importing-Custom-ROS-Message-Types)
